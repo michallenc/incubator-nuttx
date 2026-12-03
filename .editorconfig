@@ -20,6 +20,7 @@ indent_style = tab
 indent_style = tab
 [Kconfig]
 indent_style = tab
+insert_final_newline = true
 
 [*.sh]
 indent_style = tab
