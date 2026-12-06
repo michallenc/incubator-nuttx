@@ -556,6 +556,18 @@ config ARCH_CHIP_SAMV7
 	---help---
 		Atmel SAMV7 (ARM Cortex-M7) architectures
 
+config ARCH_CHIP_PIC32C
+	bool "Microchip PIC32C"
+	select ARCH_HAVE_MPU
+	select ARCH_HAVE_PROGMEM
+	select ARM_HAVE_MPU_UNIFIED
+	select ARMV7M_HAVE_STACKCHECK
+	select ARCH_HAVE_ADJTIME
+	---help---
+		Microchip PIC32C series (ARM Cortex-M7, ARM Cortex-M33 and others).
+		This doesn't include PIC32CZCA70 microcontrollers as these are
+		a copy of SAMv7 series. Use ARCH_CHIP_SAMV7 for this MCU instead.
+
 config ARCH_CHIP_SIMPLELINK
 	bool "TI SimpleLink"
 	select ARCH_HAVE_MPU

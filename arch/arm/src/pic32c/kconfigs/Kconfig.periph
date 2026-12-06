@@ -1,0 +1,77 @@
+#
+# For a description of the syntax of this configuration file,
+# see the file kconfig-language.txt in the NuttX tools repository.
+#
+
+menu "PIC32C Peripheral Support"
+
+config PIC32C_SERCOM
+	bool
+
+# SERCOM peripherals
+
+config PIC32_SERCOM0
+	bool "SERCOM0"
+	select PIC32C_SERCOM
+	---help---
+		Enables Serial Communication Interface (SERCOM) 0 peripheral
+
+config PIC32_SERCOM1
+	bool "SERCOM1"
+	select PIC32C_SERCOM
+	---help---
+		Enables Serial Communication Interface (SERCOM) 1 peripheral
+
+config PIC32_SERCOM2
+	bool "SERCOM2"
+	select PIC32C_SERCOM
+	---help---
+		Enables Serial Communication Interface (SERCOM) 2 peripheral
+
+config PIC32_SERCOM3
+	bool "SERCOM3"
+	select PIC32C_SERCOM
+	---help---
+		Enables Serial Communication Interface (SERCOM) 3 peripheral
+
+config PIC32_SERCOM4
+	bool "SERCOM4"
+	depends on PIC32C_HAVE_SERCOM4
+	select PIC32C_SERCOM
+	---help---
+		Enables Serial Communication Interface (SERCOM) 4 peripheral
+
+config PIC32_SERCOM5
+	bool "SERCOM5"
+	depends on PIC32C_HAVE_SERCOM5
+	select PIC32C_SERCOM
+	---help---
+		Enables Serial Communication Interface (SERCOM) 5 peripheral
+
+config PIC32_SERCOM6
+	bool "SERCOM6"
+	depends on PIC32C_HAVE_SERCOM6
+	select PIC32C_SERCOM
+	---help---
+		Enables Serial Communication Interface (SERCOM) 6 peripheral
+
+config PIC32_SERCOM7
+	bool "SERCOM7"
+	depends on PIC32C_HAVE_SERCOM7
+	select PIC32C_SERCOM
+	---help---
+		Enables Serial Communication Interface (SERCOM) 7 peripheral
+
+config PIC32_SERCOM8
+	bool "SERCOM8"
+	depends on PIC32C_HAVE_SERCOM8
+	select PIC32C_SERCOM
+	---help---
+		Enables Serial Communication Interface (SERCOM) 8 peripheral
+
+config PIC32_SERCOM9
+	bool "SERCOM9"
+	depends on PIC32C_HAVE_SERCOM9
+	select PIC32C_SERCOM
+	---help---
+		Enables Serial Communication Interface (SERCOM) 9 peripheral

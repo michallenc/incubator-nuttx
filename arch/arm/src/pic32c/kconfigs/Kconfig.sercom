@@ -1,0 +1,156 @@
+#
+# For a description of the syntax of this configuration file,
+# see the file kconfig-language.txt in the NuttX tools repository.
+#
+
+if PIC32_SERCOM0
+
+choice
+	prompt "SERCOM0 Mode"
+	default PIC32_SERCOM0_USART
+	depends on PIC32_SERCOM0
+
+config PIC32_SERCOM0_USART
+	bool "USART mode"
+	select USART0_SERIALDRIVER
+	select ARCH_HAVE_SERIAL_TERMIOS
+
+# TODO: there should be SPI and I2C modes as well but these are not yet
+# supported
+
+endchoice # SERCOM0 Mode
+
+choice
+	prompt "SERCOM1 Mode"
+	default PIC32_SERCOM1_USART
+	depends on PIC32_SERCOM1
+
+config PIC32_SERCOM1_USART
+	bool "USART mode"
+	select USART1_SERIALDRIVER
+	select ARCH_HAVE_SERIAL_TERMIOS
+
+# TODO: there should be SPI and I2C modes as well but these are not yet
+# supported
+
+endchoice # SERCOM1 Mode
+
+choice
+	prompt "SERCOM2 Mode"
+	default PIC32_SERCOM2_USART
+	depends on PIC32_SERCOM2
+
+config PIC32_SERCOM2_USART
+	bool "USART mode"
+	select USART2_SERIALDRIVER
+	select ARCH_HAVE_SERIAL_TERMIOS
+
+# TODO: there should be SPI and I2C modes as well but these are not yet
+# supported
+
+endchoice # SERCOM2 Mode
+
+choice
+	prompt "SERCOM3 Mode"
+	default PIC32_SERCOM3_USART
+	depends on PIC32_SERCOM3
+
+config PIC32_SERCOM3_USART
+	bool "USART mode"
+	select USART3_SERIALDRIVER
+	select ARCH_HAVE_SERIAL_TERMIOS
+
+# TODO: there should be SPI and I2C modes as well but these are not yet
+# supported
+
+endchoice # SERCOM3 Mode
+
+choice
+	prompt "SERCOM4 Mode"
+	default PIC32_SERCOM4_USART
+	depends on PIC32_SERCOM4
+
+config PIC32_SERCOM4_USART
+	bool "USART mode"
+	select USART4_SERIALDRIVER
+	select ARCH_HAVE_SERIAL_TERMIOS
+
+# TODO: there should be SPI and I2C modes as well but these are not yet
+# supported
+
+endchoice # SERCOM4 Mode
+
+choice
+	prompt "SERCOM5 Mode"
+	default PIC32_SERCOM5_USART
+	depends on PIC32_SERCOM5
+
+config PIC32_SERCOM5_USART
+	bool "USART mode"
+	select USART5_SERIALDRIVER
+	select ARCH_HAVE_SERIAL_TERMIOS
+
+# TODO: there should be SPI and I2C modes as well but these are not yet
+# supported
+
+endchoice # SERCOM5 Mode
+
+choice
+	prompt "SERCOM6 Mode"
+	default PIC32_SERCOM6_USART
+	depends on PIC32_SERCOM6
+
+config PIC32_SERCOM6_USART
+	bool "USART mode"
+	select USART6_SERIALDRIVER
+	select ARCH_HAVE_SERIAL_TERMIOS
+
+# TODO: there should be SPI and I2C modes as well but these are not yet
+# supported
+
+endchoice # SERCOM6 Mode
+
+choice
+	prompt "SERCOM7 Mode"
+	default PIC32_SERCOM7_USART
+	depends on PIC32_SERCOM7
+
+config PIC32_SERCOM7_USART
+	bool "USART mode"
+	select USART7_SERIALDRIVER
+	select ARCH_HAVE_SERIAL_TERMIOS
+
+# TODO: there should be SPI and I2C modes as well but these are not yet
+# supported
+
+endchoice # SERCOM7 Mode
+
+choice
+	prompt "SERCOM8 Mode"
+	default PIC32_SERCOM8_USART
+	depends on PIC32_SERCOM8
+
+config PIC32_SERCOM8_USART
+	bool "USART mode"
+	select USART8_SERIALDRIVER
+	select ARCH_HAVE_SERIAL_TERMIOS
+
+# TODO: there should be SPI and I2C modes as well but these are not yet
+# supported
+
+endchoice # SERCOM8 Mode
+
+choice
+	prompt "SERCOM9 Mode"
+	default PIC32_SERCOM9_USART
+	depends on PIC32_SERCOM9
+
+config PIC32_SERCOM9_USART
+	bool "USART mode"
+	select USART9_SERIALDRIVER
+	select ARCH_HAVE_SERIAL_TERMIOS
+
+# TODO: there should be SPI and I2C modes as well but these are not yet
+# supported
+
+endchoice # SERCOM9 Mode

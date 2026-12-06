@@ -1,0 +1,22 @@
+#
+# For a description of the syntax of this configuration file,
+# see the file kconfig-language.txt in the NuttX tools repository.
+#
+
+config PIC32_HAVE_SERCOM4
+	bool
+
+config PIC32_HAVE_SERCOM5
+	bool
+
+config PIC32_HAVE_SERCOM6
+	bool
+
+config PIC32_HAVE_SERCOM7
+	bool
+
+config PIC32_HAVE_SERCOM8
+	bool
+
+config PIC32_HAVE_SERCOM9
+	bool

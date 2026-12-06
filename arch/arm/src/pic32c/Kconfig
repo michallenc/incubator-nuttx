@@ -11,12 +11,183 @@ comment "PIC32C Configuration Options"
 
 choice
 	prompt "Microchip PIC32C Chip Selection"
-	default ARCH_CHIP_SAMV71Q21
+	default ARCH_CHIP_PIC32CZCA8X
 
-config ARCH_CHIP_PIC32C
-	bool "SAME70Q19"
-	select ARCH_CHIP_SAME70Q
-	select SAMV7_MEM_FLASH_512
-	select SAMV7_MEM_RAM_256
+config ARCH_CHIP_PIC32CZ8110CA80208
+	bool "PIC32CZ8110CA80208"
+	select ARCH_CHIP_PIC32CZCA80208
+	select PIC32C_MEM_RAM_1024
+	select PIC32C_MEM_FLASH_8192
+	---help---
+		CA80, 8 MB flash, 1 MB sram, 208 pin count
 
-endchoice #
+config ARCH_CHIP_PIC32CZ4010CA80208
+	bool "PIC32CZ4010CA80208"
+	select ARCH_CHIP_PIC32CZCA80208
+	select PIC32C_MEM_RAM_1024
+	select PIC32C_MEM_FLASH_4096
+	---help---
+		CA80, 4 MB flash, 1 MB sram, 208 pin count
+
+config ARCH_CHIP_PIC32CZ2051CA80208
+	bool "PIC32CZ2051CA80208"
+	select ARCH_CHIP_PIC32CZCA80208
+	select PIC32C_MEM_RAM_512
+	select PIC32C_MEM_FLASH_2048
+	---help---
+		CA80, 2 MB flash, 512 kB sram, 208 pin count
+
+config ARCH_CHIP_PIC32CZ8110CA80176
+	bool "PIC32CZ8110CA80176"
+	select ARCH_CHIP_PIC32CZCA80176
+	select PIC32C_MEM_RAM_1024
+	select PIC32C_MEM_FLASH_8192
+	---help---
+		CA80, 8 MB flash, 1 MB sram, 176 pin count
+
+config ARCH_CHIP_PIC32CZ4010CA80176
+	bool "PIC32CZ4010CA80176"
+	select ARCH_CHIP_PIC32CZCA80176
+	select PIC32C_MEM_RAM_1024
+	select PIC32C_MEM_FLASH_4096
+	---help---
+		CA80, 4 MB flash, 1 MB sram, 176 pin count
+
+config ARCH_CHIP_PIC32CZ2051CA80176
+	bool "PIC32CZ2051CA80176"
+	select ARCH_CHIP_PIC32CZCA80176
+	select PIC32C_MEM_RAM_512
+	select PIC32C_MEM_FLASH_2048
+	---help---
+		CA80, 2 MB flash, 512 kB sram, 176 pin count
+
+config ARCH_CHIP_PIC32CZ8110CA80144
+	bool "PIC32CZ8110CA80144"
+	select ARCH_CHIP_PIC32CZCA80144
+	select PIC32C_MEM_RAM_1024
+	select PIC32C_MEM_FLASH_8192
+	---help---
+		CA80, 8 MB flash, 1 MB sram, 144 pin count
+
+config ARCH_CHIP_PIC32CZ4010CA80144
+	bool "PIC32CZ4010CA80144"
+	select ARCH_CHIP_PIC32CZCA80144
+	select PIC32C_MEM_RAM_1024
+	select PIC32C_MEM_FLASH_4096
+	---help---
+		CA80, 4 MB flash, 1 MB sram, 144 pin count
+
+config ARCH_CHIP_PIC32CZ2051CA80144
+	bool "PIC32CZ2051CA80144"
+	select ARCH_CHIP_PIC32CZCA80144
+	select PIC32C_MEM_RAM_512
+	select PIC32C_MEM_FLASH_2048
+	---help---
+		CA80, 2 MB flash, 512 kB sram, 144 pin count
+
+config ARCH_CHIP_PIC32CZ8110CA80100
+	bool "PIC32CZ8110CA80100"
+	select ARCH_CHIP_PIC32CZCA80100
+	select PIC32C_MEM_RAM_1024
+	select PIC32C_MEM_FLASH_8192
+	---help---
+		CA80, 8 MB flash, 1 MB sram, 100 pin count
+
+config ARCH_CHIP_PIC32CZ4010CA80100
+	bool "PIC32CZ4010CA80100"
+	select ARCH_CHIP_PIC32CZCA80100
+	select PIC32C_MEM_RAM_1024
+	select PIC32C_MEM_FLASH_4096
+	---help---
+		CA80, 4 MB flash, 1 MB sram, 100 pin count
+
+config ARCH_CHIP_PIC32CZ2051CA80100
+	bool "PIC32CZ2051CA80100"
+	select ARCH_CHIP_PIC32CZCA80100
+	select PIC32C_MEM_RAM_512
+	select PIC32C_MEM_FLASH_2048
+	---help---
+		CA80, 2 MB flash, 512 kB sram, 100 pin count
+
+config ARCH_CHIP_PIC32CZ1051CA82100
+	bool "PIC32CZ1051CA82100"
+	select ARCH_CHIP_PIC32CZCA82100
+	select PIC32C_MEM_RAM_512
+	select PIC32C_MEM_FLASH_1024
+	---help---
+		CA82, 1 MB flash, 512 kB sram, 100 pin count
+
+config ARCH_CHIP_PIC32CZ1051CA82144
+	bool "PIC32CZ1051CA82144"
+	select ARCH_CHIP_PIC32CZCA82144
+	select PIC32C_MEM_RAM_512
+	select PIC32C_MEM_FLASH_1024
+	---help---
+		CA82, 1 MB flash, 512 kB sram, 144 pin count
+
+endchoice # Chip Selection
+
+config ARCH_CHIP_PIC32CZ
+	bool
+	default n
+	select ARCH_CORTEXM7
+	select ARCH_HAVE_FPU
+	select ARCH_HAVE_DPFPU
+	select ARMV7M_HAVE_ICACHE
+	select ARMV7M_HAVE_DCACHE
+	select ARMV7M_HAVE_ITCM
+	select ARMV7M_HAVE_DTCM
+
+config ARCH_CHIP_PIC32CZCA80208
+	bool
+	default n
+	select ARCH_CHIP_PIC32CZ
+
+# Chip capabilities
+
+config PIC32C_MEM_FLASH_1024
+	bool
+	default n
+
+config PIC32C_MEM_FLASH_2048
+	bool
+	default n
+
+config PIC32C_MEM_FLASH_4096
+	bool
+	default n
+
+config PIC32C_MEM_FLASH_8192
+	bool
+	default n
+
+config ARCH_CHIP_PIC32C_MEM_FLASH
+	hex
+	default 0x100000 if PIC32C_MEM_FLASH_1024
+	default 0x200000 if PIC32C_MEM_FLASH_2048
+	default 0x400000 if PIC32C_MEM_FLASH_4096
+	default 0x800000 if PIC32C_MEM_FLASH_8192
+
+config PIC32C_MEM_RAM_512
+	bool
+	default n
+
+config PIC32C_MEM_RAM_1024
+	bool
+	default n
+
+config ARCH_CHIP_PIC32C_MEM_RAM
+	hex
+	default 0x80000 if PIC32C_MEM_RAM_512
+	default 0x100000 if PIC32C_MEM_RAM_1024
+
+endchoice # Chip capabilities
+
+source "arch/arm/src/pic32c/kconfigs/Kconfig.have"
+
+source "arch/arm/src/pic32c/kconfigs/Kconfig.periph"
+
+menu "SERCOM Configuration"
+	depends on PIC32C_SERCOM
+	source "arch/arm/src/pic32c/kconfigs/Kconfig.sercom"
+endmenu # SERCOM Configuration

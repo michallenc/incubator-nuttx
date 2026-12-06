@@ -38,6 +38,7 @@
 #include <arch/pic32c/chip.h>
 #include "hardware/pic32c_memorymap.h"
 
+#ifdef CONFIG_ARCH_CHIP_PIC32CZ
 /* If the common ARMv7-M vector handling logic is used, then it expects
  * the following definition in this file that provides the number of
  * supported vectors external interrupts (which for the PIC32C is the same
@@ -50,6 +51,7 @@
 
 #define ARMV7M_DCACHE_LINESIZE 32  /* 32 bytes (8 words) */
 #define ARMV7M_ICACHE_LINESIZE 32  /* 32 bytes (8 words) */
+#endif
 
 /****************************************************************************
  * Pre-processor Definitions
